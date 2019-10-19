@@ -10,17 +10,17 @@ RealAntennas implements a new interface in place of the RangeModel, which operat
 
 The current baseline implements a modulator for BPSK/QPSK/8PSK/QAM varieties. The C/I (or Es/No) is compared against minimum values to select the highest order modulation.
 
-Data rate is calculated as sample rate * bits/sample. Bandwidth is given as sample rate / spectral efficiency, which is fairly reasonable for digital communications.
+Data rate is calculated as sample rate * bits/sample. Bandwidth is given simply as sample rate.  We've effectively discarded "spectral efficiency" and use an expansion factor for the Encoder in its place.
 
-Initial simplifications: the noise temperature of any antenna is fixed at 290K (as if it's always an omni on Earth). The only path loss is free-space (ie no atmospheric, or edge-diffraction). There is no pointing loss or enforced antenna directionality ala RT. We are dropping the idea of Coding Gain (increasing signal via time integration) for now.
+Initial simplifications: The DSN receiver noise temperature is set per NASA published specs.  Otherwise, ground stations default to 290K (as an omni on Earth).  Free-space path loss is always applied, but atmospheric attenuation is only applied on links to a ground station.  Atmospheric attenuation between vessels is TBD.  Edge-diffraction is not modeled.  Coding gain (via encoders, trading bandwidth for reduced C/I requirement) is implemented, though not dynamically.  Integration gain (increasing signal via time integration) is not.
 
 Frequency impacts path loss, and antennas that are not "close enough" (10% for now) in frequency cannot communicate. Bandwidth impacts noise power as expected. A given pair of CommNodes will test all possible pairs of antennas to select the best pairing for the link in each direction. Modulator pairs will always find the best modulation scheme they can both handle. CommNet links are ALMOST asymmetric: the calculations are there, but there is only a single link cost score, and I do not plan to rewrite the CommNet network graph construction/pathfinding.
 
-Antenna selection is deferred until TryConnect(), instead of selecting in UpdateComm() like stock. This way we attempt all pairwise antenna choices between two nodes. We should pay attention to runtime costs for this. The best link is defined as the one that produces the highest data rate. Other paradigms are possible, and this determination could be made per-direction. (Idea: implement "best performance" and "lowest power" link selection.)
+Antenna selection is deferred until TryConnect(), instead of selecting in UpdateComm() like stock. This way we attempt all pairwise antenna choices between two nodes. We should pay attention to runtime costs for this, though it has been minimized using the Unity Profiler. The best link is defined as the one that produces the highest data rate. Other paradigms are possible, and this determination could be made per-direction. (Idea: implement "best performance" and "lowest power" link selection.)
 
 We nullify the stock RangeModel queries, especially now that we are deferring antenna selection until TryConnect(), so we need to get there for nearly all node pairs. Our RangeModel remains a home for RSSI, path loss, noise floor and noise temperature calculations.
 
-We create from scratch CommNetHome and CommNetBody objects rather than replacing CommNet stock's. We borrowed RemoteTech's ConfigNode structure. We modified these primarily to get access to the methods that created CommNodes so we could replace them with our custom class.
+We create from scratch CommNetHome and CommNetBody objects rather than replacing CommNet stock's. We now use the Kopernicus structure for PQSCity. We modified these primarily to get access to the methods that created CommNodes so we could replace them with our custom class.
 
 We now have a basic link budget calculation, direction-specific data transmission rates, and variable modulation schemes to maximize data rate for the current SNR. I don't think I have much talent for UI, so that will need some help.
 
