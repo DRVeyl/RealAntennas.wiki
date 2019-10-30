@@ -6,7 +6,7 @@ RA allows antennas to use different radio frequency bands. These different bands
 
 **RF Bands beyond this frequency are only received by the 3 DSN stations. Communications may be intermittent in low orbit**
 
-**S-Band:** S-band is defined as 2.25 GHz. Radio waves travel very well at this band, and S-band antennas can be expected to have the longest range. The high frequency allows for moderate bitrates. S-band at tech level one can be expected to get ~330 bits/s, and at max tech level 330 kb/s
+**S-Band:** S-band is a starting tech, and defined as 2.25 GHz. Radio waves travel very well at this band, and S-band antennas can be expected to have the longest range. The high frequency allows for moderate bitrates. S-band at tech level one can be expected to get ~330 bits/s, and at max tech level 330 kb/s
 
 **X-Band:** X-band is unlocked at tech level 7, and is defined as 8.45 GHz. Radio waves travel well at this band, and X-band antennas have the second best range. The high frequency allows for good bitrates. X-band can achieve a maximum bitrate of 1.36 Mb/s. X-band is typically used for modern deep space probes because of it's good mix of range and bitrate.
 
