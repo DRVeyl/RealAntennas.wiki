@@ -1,4 +1,3 @@
-Radio Bands:
 RA allows antennas to use different radio frequency bands. These different bands have different properties, which makes them useful for different applications.
 
 VHF: VHF is a starting tech, and defined as 150 MHz. This band has enough range to be used out to the moon, but not much beyond. The low frequency means only a small amount of data can be transmitted, and only omni antennas can be effectively used. VHF at tech level one can be expected to get ~13 bits/s, and at max tech level 6.3 kb/s. 
