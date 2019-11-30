@@ -1,5 +1,5 @@
 For the first several years of any RP-1 space program, avionics are large and heavy. Many early orbital rockets get around this by using guidance on the first stage only, where the mass affects dV much less. The avionics packaged is retained until Ap, and uses nitrogen RCS to orient a spin-stabilized set of kick stages for orbital insertion. Its job done, the avionics is jettisoned before insertion for a massive delta-v savings.
-![50t to orbit: 1x XASR-bee, 2xJPL-bee, RD103 & 101 started on pad. Tank 3.](https://i.imgur.com/cKQeP02.png)
+![50t to orbit: 1x XASR-bee, 2xJPL-bee, RD103 & 101 started on pad. Tank 3.](https://i.imgur.com/KABWQlz.png)
 
 Notice the 1.25m 'bee stages, very short and squat. This improves spin stability quite a lot relative to the 0.38m version of those stages, which would save on tooling and still fit well within pad limits. As it is, this rocket tends to start "wobbling", or tracing a circle around its heading, by about 15deg by the time the final stage burns out. This is called [precession](https://en.wikipedia.org/wiki/Precession). The .38 version would precess much more in the same time, perhaps 60deg, wasting more thrust and likely not making orbit.
 
