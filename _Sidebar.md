@@ -1,4 +1,4 @@
-* [RA Wiki Home](Home)
+### [Wiki Home](Home)
 
 ### Getting Started
 * [Basic Advice](Quickstart-Guide)
