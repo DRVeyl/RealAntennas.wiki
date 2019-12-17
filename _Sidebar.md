@@ -1,6 +1,8 @@
-### Real Antennas
-* [Home](Home)
-* [Quickstart Guide](Quickstart-Guide)
+* [RA Wiki Home](Home)
+
+### Getting Started
+* [Basic Advice](Quickstart-Guide)
+* [Antennas 101](Terms-to-Know)
 
 ### Information
 * [Radio Bands Comparison](RF-Bands-Overview)
