@@ -7,11 +7,13 @@ This describes the efficiency of converting input power into radio waves going i
 
 This depends wholly on the selected "Transmit Power (dBm)" slider, and represents how much signal is actually going into space. Whether another antenna is in theoretical range of you depends on gain, transmitter power, and possibly receiver temperature (currently not implemented).
 
-### Power consumption
+### Power (Idle)
 
-This is your active power consumption. This linearly scales with transmitter power, and goes down as tech level improves. Power consumption minus transmitter power tells you how much electricity is being wasted by inefficiencies in antenna design.
+This is your idling power consumption: the antenna always draws this much power for electronics and the receiver, etc.
 
-* Note: Idle power consumption is currently not listed, and is currently set to 10% of power consumption. This is overly generous for early antennas, and is liable to go way up in future releases.
+### Power (Active)
+
+This is your active power consumption, which is added to the idling power when actively transmitting data. This linearly scales with transmitter power, and goes down as tech level improves. Active power consumption minus transmitter power tells you how much electricity is being wasted by inefficiencies in antenna design.
 
 ### Planning Result
 
