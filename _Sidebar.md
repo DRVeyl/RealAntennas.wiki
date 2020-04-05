@@ -6,7 +6,7 @@
 
 ### Information
 * [Radio Bands Comparison](RF-Bands-Overview)
-* [Tech Upgrades](Tech Upgrades)
+* [Tech Upgrades](Tech-Upgrades)
 
 ### Development
 * [Tech Notes](Tech-Notes)
