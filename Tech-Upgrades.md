@@ -1,0 +1,1 @@
+Unlike Remote Tech or the stock comms system, upgrades are very important in Real Antennas.
