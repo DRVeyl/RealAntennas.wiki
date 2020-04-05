@@ -1,6 +1,7 @@
 Unlike Remote Tech or the stock comms system, upgrades are very important in Real Antennas. New antenna levels can be unlocked in R&D, and ground station upgrades provide a significant boost to ground station antenna gain.
 
 **Tech levels**
+
 Upgrading tech levels adds many improvements to your antennas, including better data encoding, lower noise levels, and more efficient amplifiers. The two main improvements are efficiency and idle power draw. 
 
 Idle power draw is the base power draw of the encoding equipment of your antenna. An antenna will always draw this much power, even when it is inactive, but it will remain constant no matter how large or small the antenna is.
