@@ -24,10 +24,13 @@ This window gives you the ability to select your antenna planning peer.  The def
 4. **Celestial Bodies** This functions differently from the other options.  When you set your peer to another celestial body, the planner will calculate the link between your antenna and the most sensitive ground station on your home body at both the maximum and minimum separations between that celestial body and your home body.  If you are planning interplanetary communications then you want to use this option.
 5. **Ground Stations** Opens the list of all ground stations.  Use this when you want to plan connections to the more common ground stations which are less sensitive.
 
+# Examples
 
 In this first example, the antenna will be representative of an early lunar probe in Real Solar System.  The planning peer is set to the default, so the calculations will be in reference to our most sensitive ground stations.  The planning altitude is set to the approximate maximum separation between the Earth and the Moon (406,000 km).  Looking at the rates for Transmit/Receive, we see there will **not** be a connection at this altitude.  Remember that the rate for both transmit and receive must be greater than zero to establish a connection.
 
 ![][C16_TL1_30dBm]
+
+***
 
 In the next example, the situation will be more complicated.  We'll look at craft to craft communications at relatively short distances. In this scenario, we're planning a relay network of four satellites to reduce communication drop outs with craft in low orbits.  This network will consist of four evenly spaced satellites around the Earth in circular orbits about 3400 km above the surface.  At the selected tech level, we have the option to use S-band, but opt to use UHF because there are more ground stations that can receive at that frequency.
 
@@ -38,6 +41,8 @@ The planning altitude is set to a bit more than the distance from a given relay 
 Note that we do not check if the relays can talk to the ground stations.  Due to the considerable sensitivity of ground stations, this is a given.  A more interesting question is whether relays can talk to relays.  The distance between relays is more than 12,000 km but the link will have the higher gain Communotron 16 on both ends.  In this case it works out that relays can talk to relays. 
  
 ![][C16_to_avionics_TL3]
+
+***
 
 Finally, here is an example of planning interplanetary communications.  The planning peer has been set to Venus, so the calculations for transmit and receive will be at both minimum and maximum separation between the Earth and Venus.  At minimum separation the antenna can establish a connection back to Earth because both transmit and receive are above zero (645 bps and 41.3 Kbps respectively).  At maximum separation there will not be a connection because transmit and receive are not both greater than zero.
 
