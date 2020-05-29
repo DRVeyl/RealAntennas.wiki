@@ -5,6 +5,7 @@
 * [Antennas 101](Terms-to-Know)
 
 ### Information
+* [Antenna Planner](Antenna-Planning-Guide)
 * [Radio Bands Comparison](RF-Bands-Overview)
 * [Tech Upgrades](Tech-Upgrades)
 
