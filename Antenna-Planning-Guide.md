@@ -6,8 +6,8 @@ First, lets go over the part action window (PAW) for RealAntennas.  The RealAnte
 
 ![][C16_PAW]
 
-1. **Peer** This line tells you what your antenna is trying to connect to.  By default it will set the peer to the most sensitive ground station on your home body.  The planning peer can be changed via the antenna planning GUI to a specific ground station, a particular antenna on a ProtoVessel, an antenna on the current craft.
-2. **Planning Altitude (Mm)** This is the distance between your antenna and the other antenna/ground station you are trying to connect to.  It is in units of megameters (1000 km) and can be varied from 1 to 1000 Mm.  If you would like to plan around an interplanetary distances (> 1000 Mm) then you should change the peer to the relevant body using the antenna planning GUI. 
+1. **Peer** This line tells you what your antenna is trying to connect to.  By default it will set the peer to the most sensitive ground station on your home body.  The planning peer can be changed via the antenna planning GUI to a specific ground station, a particular antenna on a ProtoVessel, or an antenna on the current craft.
+2. **Planning Altitude (Mm)** This is the distance between your antenna and the other antenna/ground station you are trying to connect to.  It is in units of megameters (1000 km) and can be varied from 1 to 1000 Mm.  If you would like to plan around interplanetary distances (> 1000 Mm) then you should change the peer to the relevant body using the antenna planning GUI. 
 3. **Transmit** The nominal data rate you will be able to send to your peer at the given settings.  So long as this number **and** the next number are greater than zero you will have a connection.
 4. **Receive** The rate at which you can receive data from your peer.  As above, if this number **and** the previous number are greater than zero then you will have a connection.
 5. **Active Transmission Time** This line will only appear if you have installed Kerbalism alongside RealAntennas.  It is the percentage of time that you believe your craft will spend actively transmitting.  The Kerbalism planner can then give the EC consumption rate of your antenna without assuming it will constantly be actively transmitting.
@@ -39,7 +39,7 @@ Note that we do not check if the relays can talk to the ground stations.  Due to
  
 ![][C16_to_avionics_TL3]
 
-Finally, here is an example of planning interplanetary communications.  The planning peer has been set to Venus, so the calculations for transmit and receive will be at both minimum and maximum separation between the Earth and Venus.  At minimum separation the antenna can establish a connection back to Earth because both transmit and receive are above zero(645 bps and 41.3 Kbps respectively).  At maximum separation there will not be a connection because transmit and receive are not both greater than zero.
+Finally, here is an example of planning interplanetary communications.  The planning peer has been set to Venus, so the calculations for transmit and receive will be at both minimum and maximum separation between the Earth and Venus.  At minimum separation the antenna can establish a connection back to Earth because both transmit and receive are above zero (645 bps and 41.3 Kbps respectively).  At maximum separation there will not be a connection because transmit and receive are not both greater than zero.
 
 ![][RA2_Venus]
 
