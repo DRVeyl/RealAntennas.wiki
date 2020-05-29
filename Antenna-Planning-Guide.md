@@ -14,8 +14,8 @@ First, lets go over the part action window (PAW) for RealAntennas.  The RealAnte
 6. **Antenna Planning GUI** Will open a new window that allows selection of the peer antenna.  It is explained further below.
 7. **Refresh Planner** A button that will refresh the connection calculations if you have made changes to the peer.  Particularly useful if you are planning a connection between two antennas in the VAB. 
 
-
 ![][Planning_GUI]
+
 This window gives you the ability to select your antenna planning peer.  The default behavior is to set the peer to the most sensitive ground station on the home body.  However, there are plenty of situations where that connection is not the one you are concerned about.  In those cases you will use the antenna planning GUI to select the peer.
 
 1. **Ground Station TechLevel** Lets you adjust the level of your tracking station in the planner.  Useful when designing a mission that will not work with existing ground stations, but may work with upgraded ground stations.
