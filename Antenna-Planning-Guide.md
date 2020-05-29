@@ -1,4 +1,4 @@
-NOTE: This is a work in progress.  The intent is to familiarize a user with the knobs available in the PAW.  It is not intended to be RSS or RP-1 specific.
+NOTE: This is a work in progress and open for comments.  The intent is to familiarize a user with the knobs available in the PAW.  It is not intended to be RSS or RP-1 specific.
 
 Before reading this guide, make sure you've read the quick start guide to RealAntennas.  There are several important basics to understand about RealAntennas before you start using the planner.  
 
