@@ -1,6 +1,7 @@
 How to patch antennas in other mods:
 
-Patch configs can contain
+Patch configs can contain either
+
 `@PART[SurfAntenna]:HAS[@MODULE[ModuleDataTransmitter]]   `
 `{`
 `!MODULE[ModuleDataTransmitter],* {}`
