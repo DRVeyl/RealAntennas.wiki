@@ -11,3 +11,4 @@
 
 ### Development
 * [Tech Notes](Tech-Notes)
+* [Part Configs](Part-Configs)
