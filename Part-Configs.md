@@ -10,7 +10,7 @@ Patch configs can contain either
 
 %MODULE[ModuleRealAntenna] { %referenceGain = 3.0 }
 
-}
+}`
 
 or
 
