@@ -1,4 +1,3 @@
 Welcome to the RealAntennas wiki!
-
-Download note:  Download a RealAntennas release, NOT the master branch.  The master branch will not contain the binary.  IF there are commits to the master branch since the latest release, .cfg changes **may** be compatible with the binary.
+该Wiki是对原作者的wiki进行机翻后人工调整，方便中国玩家。
 
