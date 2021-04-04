@@ -1,8 +1,8 @@
 ### [Wiki Home](Home)
 
 ### Getting Started
-* [Basic Advice](Quickstart-Guide)
-* [Antennas 101](Terms-to-Know)
+* [基本建议](Quickstart-Guide)
+* [天线类 101](Terms-to-Know)
 
 ### Information
 * [Antenna Planner](Antenna-Planning-Guide)
