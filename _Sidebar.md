@@ -1,7 +1,7 @@
 ### [Wiki Home](Home)
 
 ### 入门
-* [基本建议](Quickstart-Guide)
+* [基本建议](快速入门指南)
 * [天线类101](Terms-to-Know)
 
 ### 信息
