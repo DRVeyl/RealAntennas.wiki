@@ -1,14 +1,14 @@
 ### [Wiki Home](Home)
 
-### 入门
-* [基本建议](快速入门指南)
-* [天线类101](须知)
+### Getting Started
+* [Basic Advice](Quickstart-Guide)
+* [Antennas 101](Terms-to-Know)
 
-### 信息
-* [天线规划师](Antenna-Planning-Guide)
-* [无线电频段比较](RF-Bands-Overview)
-* [技术升级](Tech-Upgrades)
+### Information
+* [Antenna Planner](Antenna-Planning-Guide)
+* [Radio Bands Comparison](RF-Bands-Overview)
+* [Tech Upgrades](Tech-Upgrades)
 
-### 开发
-* [技术说明](Tech-Notes)
-* [部件配置](Part-Configs)
+### Development
+* [Tech Notes](Tech-Notes)
+* [Part Configs](Part-Configs)
