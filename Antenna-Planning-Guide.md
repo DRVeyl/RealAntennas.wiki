@@ -10,6 +10,7 @@ To access the antenna planning GUI find and click the antenna planning button un
 2. **Antenna Planning** Will open a new antenna planning window each time the button is pressed.  It is explained further below.
 
 ![][Planning_GUI]
+
 This menu has all of the knobs for antenna planning and there's a lot to go over. Lets run everything down from top to bottom 
 
 The default behavior is to set the peer to the most sensitive ground station on the home body.  However, there are plenty of situations where that connection is not the one you are concerned about.  In those cases you will use the antenna planning GUI to select the peer.
@@ -35,7 +36,7 @@ Note that we do not check if the relays can talk to the ground stations.  Due to
  
 ![][C16_to_avionics_TL3]
 
-Finally, here is an example of planning interplanetary communications.  The radio button for Venus has been pressed, so the min and max planning distance are set to the minimum and maximum separation between the Earth and Venus.  At minimum separation the antenna can establish a connection back to Earth because both transmit and receive are above zero(2.6 Kbps and 82.5 Kbps respectively).  At maximum separation there will not be a connection because transmit and receive are not both greater than zero. 
+Finally, here is an example of planning interplanetary communications.  The radio button for Venus has been pressed, so the min and max planning distance are set to the minimum and maximum separation between the Earth and Venus.  At minimum separation the antenna can establish a connection back to Earth because both transmit and receive are above zero (2.6 Kbps and 82.5 Kbps respectively).  At maximum separation there will not be a connection because transmit and receive are not both greater than zero. 
 
 ![][RA2_Venus]
 
