@@ -7,37 +7,16 @@ real life example of math involved in uhf antenna gain [NIST resource link](http
 ***
 Omni 
 ***
-Patch configs can contain either
+Patch configs should contain:
 
-`@PART[partname]:HAS[@MODULE[ModuleDataTransmitter]]`
-
-`{`
-
-       `!MODULE[ModuleDataTransmitter],* {}`
-
-       `%MODULE[ModuleRealAntenna] { %referenceGain = 3.0 }`
-
-`}`
-
-or
-
-`@PART[partname]:HAS[@MODULE[ModuleDataTransmitter]]  `
-
-`{`
-
-`!MODULE[ModuleDataTransmitter],* {}`
-
-    `MODULE`
-
-    `{`
-
-        `name = ModuleRealAntenna`
-
-        `referenceGain = 3.0`
-
-    `}`
-
-`}`
+```
+@PART[partname]:HAS[!MODULE[ModuleRealAntenna]]:BEFORE[RealAntennas]
+{
+       !MODULE[ModuleDataTransmitter],* {}
+       %MODULE[ModuleRealAntenna] { %referenceGain = 3.0 }
+}
+```
+This deletes the stock ModuleDataTransmitter and creates a ModuleRealAntenna for <partname> if a ModuleRealAntenna does not already exist.
 
 ![image of VAB results](https://media.discordapp.net/attachments/329685702247841792/777582022314819594/unknown.png)
 
@@ -45,36 +24,13 @@ or
 ***
 Directional Antenna
 ***
-Patch configs can contain either
-
-`@PART[partname]:HAS[@MODULE[ModuleDataTransmitter]]`
-
-`{`
-
-       `!MODULE[ModuleDataTransmitter],* {}`
-
-       `%MODULE[ModuleRealAntenna] { %antennaDiameter = 4.80 }`
-
-`}`
-
-or
-
-`@PART[partname]:HAS[@MODULE[ModuleDataTransmitter]]  `
-
-`{`
-
-`!MODULE[ModuleDataTransmitter],* {}`
-
-    `MODULE`
-
-    `{`
-
-        `name = ModuleRealAntenna`
-
-        `antennaDiameter = 4.8`
-
-    `}`
-
-`}`
+Patch configs should contain:
+```
+@PART[partname]:HAS[!MODULE[ModuleRealAntenna]]:BEFORE[RealAntennas]
+{
+       !MODULE[ModuleDataTransmitter],* {}
+       %MODULE[ModuleRealAntenna] { %antennaDiameter = 4.80 }
+}
+```
 
 ![sizing dishes](https://media.discordapp.net/attachments/329685702247841792/778070312528904212/unknown.png)
