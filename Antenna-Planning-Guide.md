@@ -20,7 +20,7 @@ This menu has all of the knobs for antenna planning and there's a lot to go over
 5. **Plan!** Press this button when you want to know the result of attempting a connection between the two selected antennas at the given distances. The adjacent toggle for Show Details will open the rather detailed debug GUI in a new window if enabled when you press Plan!
 
 
-In this first example, the antenna will be representative of an early lunar probe in Real Solar System.  The planning peer is set to the default, so the calculations will be in reference to our most sensitive ground stations.  The planning altitude is set to the approximate maximum separation between the Earth and the Moon (400,000 km).  Looking at the rates for Transmit/Receive, we see there will **not** be a connection at this altitude.  Remember that the rate for both transmit and receive must be greater than zero to establish a connection.
+In this first example, the antenna will be representative of an early lunar probe in Real Solar System.  The planning peer is set to the most sensitive ground station available.  The planning altitude is set to the approximate maximum separation between the Earth and the Moon (400,000 km).  Looking at the rates for Transmit/Receive, we see there will **not** be a connection at this altitude.  Remember that the rate for both transmit and receive must be greater than zero to establish a connection.
 
 ![][C16_TL1_30dBm]
 
