@@ -12,7 +12,7 @@ Efficiency is how well the antenna amplifiers can convert electricity into radio
 
 * **Tech Level 1**: Lunar Range comms. Although still using analog transmitters, improvements in miniaturization allow for practical communication out to the moon, although the high power draw means you will probably still want to keep your antenna shut down until you have data to transmit. Amplifiers are roughly 8% efficient, and the encoders have an idle power draw of 0.3 watts.
 
-* **Tech Level 2**: Digital comms. Switching to digital encoding allows for a nearly 16 times increase in bandwidth, and much better sensitivity and lower noise allows for better range. However, the digital encoding equipment is much more power hungry than the simple analog equipment. Amplifiers are roughly 10% efficient, and the encoders have an idle power draw of 8 watts.
+* **Tech Level 2**: Digital comms. Switching to digital encoding allows for a nearly 16 times increase in bandwidth, and much better sensitivity and lower noise allows for better range. However, the digital encoding equipment is much more power hungry than the simple analog equipment. Amplifiers are roughly 10% efficient, and the encoders have an idle power draw of 8 watts. From this tech level on, your vehicles can relay signals, without the need of an extra antenna.
 
 * **Tech Level 3**: Interplanetary comms. Further reductions in noise and improvements in encoding and miniaturization gives more performance, allowing for practical communication throughout the inner solar system. However, this results in even more power hungry digital equipment, further increasing idle power draw. Amplifiers are roughly 13% efficient, and the encoders have an idle power draw of 19.5 watts.
 
