@@ -25,14 +25,12 @@ If you want to plan for interplanetary distances instead of Earth to Moon distan
 
 ![Example planning GUI layout for Earth to Moon][C16_TL1_30dBm]
 
-
 ### MEO relay example
 In this example, we'll look at craft to craft communications at relatively short distances. The only major difference between this example and the previous example is that we have to select the peer antenna and specify some reasonable distances. To set the peer we have changed the cycle button for Peer from GroundStation to Vessel and then selected the appropriate relay antenna from the list. 
 
 In this scenario, we're planning a relay network of four satellites to reduce communication drop outs with craft in low orbits.  This network will consist of four evenly spaced satellites around the Earth in circular orbits about 3400 km above the surface.  Since we are not concerned with building a high data rate network in this example and are only using omni antennas with a fixed gain, we select the VHF band to minimize path losses. In this case our primary antenna is the built in omni antenna in a procedural avionics part, and the peer antenna is the fixed Communotron 16-S omni antenna on the Relay I vessel.
 
 ![Example planning GUI layout for MEO relay network][C16S_to_avionics_TL2]
-
 
 The distances have been set to the distance between our relay and a hypothetical NewVessel. The maximum distance corresponds to NewVessel sitting above the limb of the Earth (phase angle = +/- 90 degrees) as viewed from our relay. The minimum distance corresponds to the hypothetical NewVessel crossing directly below our relay (phase angle = 0 degrees). If our relays are in circular orbits 3400 km above the surface and our spacecraft are in 200 km altitude circular parking orbits some basic geometry will tell you these distances are approximately 11.8 Mm and 3.2 Mm respectively.
 
@@ -62,6 +60,6 @@ Here's some tidbits of wisdom from the most important bits of this.
 
 
 
-[C16_TL1_30dBm]: https://i.imgur.com/JF4gmiQ.png "An early antenna without a connection"
-[C16S_to_avionics_TL2]: https://i.imgur.com/RqLgvV1.png "An early relay to reduce communication drop outs in LEO"
-[Debugger]: https://i.imgur.com/0dtUrxe.png "Example image showing the debug GUI"
+[C16_TL1_30dBm]: https://user-images.githubusercontent.com/64326149/233512024-31131dad-b3bd-4e8d-907c-7aeb4035e1a0.png "An early antenna without a connection"
+[C16S_to_avionics_TL2]: https://user-images.githubusercontent.com/64326149/233512132-91a80a56-4802-4e81-a8b1-04778fcdbabd.png "An early relay to reduce communication drop outs in LEO"
+[Debugger]: https://user-images.githubusercontent.com/64326149/233512200-7872f37d-af87-4881-a76d-957cd667bd52.png "Example image showing the debug GUI"
